@@ -1,4 +1,4 @@
-# CareerGraph AI
+# CareerGram AI
 
 > An AI-powered Curriculum-to-Career Alignment Platform bridging the gap between academic learning and industry readiness
 
